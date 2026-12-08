@@ -1,0 +1,9 @@
+PASS  1 README: 「넣으면」 문장 있음, 빈칸 표시 없음
+PASS  2 데이터: data/clean.csv 데이터 532줄 (머리줄 제외)
+PASS  3 코드 문법: .py 4개 중 문법 오류 없음
+PASS  4 실행 증거: train_log.txt가 train.py, clean.py, data/clean.csv보다 나중
+PASS  5 틀린 사례: results/wrong_examples.csv 있음
+PASS  6 비밀키: 키를 직접 적은 줄 없음
+PASS  7 개인정보: 개인정보 열 없음, 휴대폰 번호 0개, 이메일 0개
+PASS  8 AI 기록: 빈칸 표시 없음
+FAIL 0개
