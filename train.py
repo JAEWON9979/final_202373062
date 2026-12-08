@@ -87,7 +87,7 @@ def main():
         "로지스틱 회귀": make_pipeline(preprocess(), LogisticRegression(max_iter=1000, random_state=SEED)),
         "결정트리(깊이 제한 없음)": make_pipeline(preprocess(), DecisionTreeClassifier(random_state=SEED)),
         "결정트리(깊이 3)": make_pipeline(preprocess(), DecisionTreeClassifier(max_depth=3, random_state=SEED)),
-        "신경망(은닉층 16개)": make_pipeline(preprocess(), MLPClassifier(
+        "신경망(은닉층 1개, 뉴런 16개)": make_pipeline(preprocess(), MLPClassifier(
             hidden_layer_sizes=(16,), max_iter=2000, random_state=SEED)),
     }
 
