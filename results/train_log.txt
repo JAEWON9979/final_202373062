@@ -37,7 +37,7 @@ scikit-learn 1.5.2, random_state=42, test_size=0.25
     강수량 > 3.70
         → 예측 적음 (이 칸 훈련 52줄, 많음 비율 0.000)
 
-틀린 사례 22줄 → results/wrong_examples.csv (첫 열은 clean.csv의 줄 번호)
+틀린 사례 22줄 → results/wrong_examples.csv (첫 열은 clean.csv의 행 번호, 0부터)
     요일 대여소유형  거치대수    기온  강수량   풍속  실제  예측  많음_확률
 63   금   주거지    12  17.8  0.0  2.9  적음  많음  0.738
 193  수   대학가    19  25.9  3.1  3.2  적음  많음  0.738

@@ -157,7 +157,7 @@ def main():
     wrong = X_test.assign(실제=y_test, 예측=pred, 많음_확률=proba.round(3))
     wrong = wrong[wrong["실제"] != wrong["예측"]]
     wrong.to_csv(RESULTS / "wrong_examples.csv", encoding="utf-8-sig")
-    print(f"틀린 사례 {len(wrong)}줄 → results/wrong_examples.csv (첫 열은 clean.csv의 줄 번호)")
+    print(f"틀린 사례 {len(wrong)}줄 → results/wrong_examples.csv (첫 열은 clean.csv의 행 번호, 0부터)")
     print(wrong.to_string())
     print()
 
